@@ -5,6 +5,7 @@ Reusable Codex skills by Matija Grcic.
 | Skill | Purpose |
 | --- | --- |
 | [steer-work](skills/steer-work/SKILL.md) | Carry sustained implementation and research through a persistent manager, runners, written steers, and scheduled checks. |
+| [fan-out](skills/fan-out/SKILL.md) | Run parallel builders, integrate their work, and send it through independent review before returning one report. |
 | [name-tasks](skills/name-tasks/SKILL.md) | Name or rename Codex chats with accurate, consistent titles that are easy to scan. |
 | [situational-awareness](skills/situational-awareness/SKILL.md) | Make the current situation, evidence, and corrections visible across participants and distribute reasoning across complementary roles. |
 | [show-me-arhitecture](skills/show-me-arhitecture/SKILL.md) | Propose or explain software architecture with Mermaid diagrams, typed interfaces, and clear ownership of data and state. |
@@ -16,6 +17,11 @@ Ask Codex to install the skill you want from its folder.
 ```text
 Use $skill-installer to install steer-work from
 https://github.com/matijagrcic/codex-skills/tree/main/skills/steer-work
+```
+
+```text
+Use $skill-installer to install fan-out from
+https://github.com/matijagrcic/codex-skills/tree/main/skills/fan-out
 ```
 
 ```text

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fan Out"
+  short_description: "Parallel builders and independent reviewers"
+  default_prompt: "Use $fan-out to split this task across builders, review their combined work, and return one final report."
