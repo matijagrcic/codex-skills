@@ -8,7 +8,15 @@ Reusable Codex skills by Matija Grcic.
 | [fan-out](skills/fan-out/SKILL.md) | Run parallel builders, integrate their work, and send it through independent review before returning one report. |
 | [name-tasks](skills/name-tasks/SKILL.md) | Name or rename Codex chats with accurate, consistent titles that are easy to scan. |
 | [situational-awareness](skills/situational-awareness/SKILL.md) | Make the current situation, evidence, and corrections visible across participants and distribute reasoning across complementary roles. |
+| [find-implicit-state](skills/find-implicit-state/SKILL.md) | Trace hidden state, event handlers, guards, and side effects to their owners and evidence. |
+| [model-app-behavior](skills/model-app-behavior/SKILL.md) | Turn observations or product intent into a reviewable statechart, backend contracts, and replay scenarios. |
+| [clone-app-behavior](skills/clone-app-behavior/SKILL.md) | Recreate an app flow from evidence and verify its observable behavior against the reference. |
+| [show-me](skills/show-me/SKILL.md) | Walk through a behavior model and turn an approved flow into an interactive desktop and mobile UI preview. |
 | [show-me-arhitecture](skills/show-me-arhitecture/SKILL.md) | Propose or explain software architecture with Mermaid diagrams, typed interfaces, and clear ownership of data and state. |
+
+**Try a model-first flow**
+
+Start with `$find-implicit-state` for existing code or `$model-app-behavior` for a new flow. Review what happens when the same action is taken from different starting conditions. Once you accept the model, `$show-me` turns its scenarios into a UI proposal for your approval. Use `$clone-app-behavior` to carry that process through implementation and replay against a reference. [Try the pickup desk example locally](docs/try-model-first.md)
 
 **Install**
 
