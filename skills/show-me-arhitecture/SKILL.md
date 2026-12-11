@@ -22,6 +22,8 @@ Make the design easy for an engineer to inspect and change. Start with what the 
 - Show the consequential failure paths. Name retry ownership, the replay key, and the visible result of a partial failure where those apply. Use a short state diagram when state transitions drive behavior.
 - Map the design to existing files and proposed changes. Compare alternatives when they change a material decision. For new or changed behavior, propose the first test-driven development (TDD) case: name the public interface, concrete input, expected observable result, and its independent source. Plan one failing test and the smallest passing change per slice. Match the verification surface to the behavior and close with open decisions.
 
-Keep explanations beside the diagram, schema, or snippet they support. Use Markdown with fenced Mermaid as the default. Put long designs in a linked local Markdown file when that is easier to review. For a user-facing layout or interaction, use the applicable UI preview workflow.
+Keep explanations beside the diagram, schema, or snippet they support. Use Markdown with fenced Mermaid as the default. Put long designs in a linked local Markdown file when that is easier to review.
+
+For a model-first flow, read the behavior model and its evidence from `$model-app-behavior`, `$clone-app-behavior`, or the user. Reuse its transition IDs to show which component owns a guard, performs an effect, and reports the result. Walk the user through a branch whose outcome depends on prior context and settle any decision that changes the contract. For a UI proposal, pass the agreed model and scenario to `$show-me` when available. Show a focused desktop and mobile HTML preview for approval before implementation, honoring an existing approval or an explicit waiver for that scope.
 
 Finish with a design the user can review. Describe the proposed changes without editing product code unless the user separately asks for implementation.
