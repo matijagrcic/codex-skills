@@ -13,6 +13,7 @@ Reusable Codex skills by Matija Grcic.
 | [clone-app-behavior](skills/clone-app-behavior/SKILL.md) | Recreate an app flow from evidence and verify its observable behavior against the reference. |
 | [show-me](skills/show-me/SKILL.md) | Walk through a behavior model and turn an approved flow into an interactive desktop and mobile UI preview. |
 | [show-me-arhitecture](skills/show-me-arhitecture/SKILL.md) | Propose or explain software architecture with Mermaid diagrams, typed interfaces, and clear ownership of data and state. |
+| [roboflow](skills/roboflow/SKILL.md) | Describe what you want to detect, measure, or extract from images or video. Codex builds and tests the Workflow in Roboflow. [Example guide](skills/roboflow/references/roboflow-mcp-guide.md) |
 
 **Try a model-first flow**
 
@@ -45,6 +46,11 @@ https://github.com/matijagrcic/codex-skills/tree/main/skills/situational-awarene
 ```text
 Use $skill-installer to install show-me-arhitecture from
 https://github.com/matijagrcic/codex-skills/tree/main/skills/show-me-arhitecture
+```
+
+```text
+Use $skill-installer to install roboflow from
+https://github.com/matijagrcic/codex-skills/tree/main/skills/roboflow
 ```
 
 Each skill works independently and will be available on the next turn after installation.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roboflow"
+  short_description: "Build and test Roboflow Workflows from plain language"
+  default_prompt: "Use $roboflow to build and test a Workflow that reads lot codes from carton photos and flags unreadable codes."
